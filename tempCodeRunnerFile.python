@@ -1,0 +1,16 @@
+
+# 2. Preguntar cuántos boletos desea comprar
+boletos = int(input("¿Cuántos boletos deseas comprar? "))
+
+# 3. Calcular el costo total
+precio_boleto = 5.50
+total = boletos * precio_boleto
+
+# 4. Preguntar con cuánto dinero va a pagar
+dinero = float(input("¿Con cuánto dinero vas a pagar? "))
+
+# 5. Calcular el cambio
+cambio = dinero - total
+
+# 6. Imprimir el mensaje final
+print(f"Gracias por tu compra {nombre}. El total de tus boletos es ${total:.2f}. Pagaste con ${dinero:.2f} y tu vuelto es ${cambio:.2f}. ¡Disfruta la película!")
